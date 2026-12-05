@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+ <defs>
+  <linearGradient id="gMain" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#ff8a95"/><stop offset=".45" stop-color="#ff4d5e"/><stop offset="1" stop-color="#c81f3c"/>
+  </linearGradient>
+  <linearGradient id="gCool" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#a9b6ff"/><stop offset=".5" stop-color="#7c8cff"/><stop offset="1" stop-color="#4b57c9"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#ffe6a8"/><stop offset=".5" stop-color="#e9b95f"/><stop offset="1" stop-color="#b07f24"/>
+  </linearGradient>
+  <linearGradient id="gTeal" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#9bf0e0"/><stop offset=".5" stop-color="#39c9b2"/><stop offset="1" stop-color="#1c7f70"/>
+  </linearGradient>
+  <linearGradient id="gPlate" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#2b3448"/><stop offset="1" stop-color="#161b27"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx=".35" cy=".25" r=".9">
+   <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+ </defs>
+
+ <symbol id="i-islam" viewBox="0 0 24 24">
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gPlate)"/>
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gGlow)" opacity=".25"/>
+  <path d="M6.4 17.4v-3.6a5.6 5.6 0 0 1 11.2 0v3.6z" fill="url(#gTeal)"/>
+  <path d="M12 5.6a2.6 2.6 0 1 0 2.1 4.2 3.2 3.2 0 1 1-2.1-4.2z" fill="url(#gGold)"/>
+  <rect x="5.4" y="17.4" width="13.2" height="1.6" rx=".8" fill="url(#gCool)"/>
+ </symbol>
+
+ <symbol id="i-adhkar" viewBox="0 0 24 24">
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gPlate)"/>
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gGlow)" opacity=".22"/>
+  <circle cx="8" cy="8.6" r="1.7" fill="url(#gGold)"/>
+  <circle cx="12" cy="7.2" r="1.7" fill="url(#gGold)"/>
+  <circle cx="16" cy="8.6" r="1.7" fill="url(#gGold)"/>
+  <circle cx="17.4" cy="12.4" r="1.7" fill="url(#gGold)"/>
+  <circle cx="15" cy="15.6" r="1.7" fill="url(#gGold)"/>
+  <path d="M8 8.6 12 7.2l4 1.4 1.4 3.8-2.4 3.2" fill="none" stroke="#8a6a20" stroke-width="1" opacity=".6"/>
+ </symbol>
+
+ <symbol id="i-duas" viewBox="0 0 24 24">
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gPlate)"/>
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gGlow)" opacity=".22"/>
+  <path d="M8.4 18.2c-1.7-1.4-3-3.3-3-5.4 0-1.3.8-2.1 1.8-2.1 1.1 0 1.8.8 1.8 2.1V7.6c0-.9.5-1.5 1.2-1.5s1.2.6 1.2 1.5v4.1" fill="none" stroke="url(#gMain)" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M15.6 18.2c1.7-1.4 3-3.3 3-5.4 0-1.3-.8-2.1-1.8-2.1-1.1 0-1.8.8-1.8 2.1V7.6c0-.9-.5-1.5-1.2-1.5s-1.2.6-1.2 1.5v4.1" fill="none" stroke="url(#gMain)" stroke-width="1.7" stroke-linecap="round"/>
+ </symbol>
+
+ <symbol id="i-prayer" viewBox="0 0 24 24">
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gPlate)"/>
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gGlow)" opacity=".22"/>
+  <circle cx="12" cy="12" r="6.4" fill="none" stroke="url(#gCool)" stroke-width="1.8"/>
+  <path d="M12 8.4V12l2.6 1.8" fill="none" stroke="url(#gCool)" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M17.6 5.6a2 2 0 1 0 1.7 3.2 2.6 2.6 0 1 1-1.7-3.2z" fill="url(#gGold)"/>
+ </symbol>
+
+ <symbol id="i-tools" viewBox="0 0 24 24">
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gPlate)"/>
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gGlow)" opacity=".22"/>
+  <circle cx="12" cy="12" r="3.2" fill="none" stroke="url(#gTeal)" stroke-width="1.9"/>
+  <path d="M12 5.4v2.2M12 16.4v2.2M5.4 12h2.2M16.4 12h2.2M7.4 7.4l1.5 1.5M15.1 15.1l1.5 1.5M16.6 7.4l-1.5 1.5M8.9 15.1l-1.5 1.5" stroke="url(#gTeal)" stroke-width="1.7" stroke-linecap="round"/>
+ </symbol>
+
+ <symbol id="i-apps" viewBox="0 0 24 24">
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gPlate)"/>
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gGlow)" opacity=".22"/>
+  <rect x="7.4" y="4.6" width="9.2" height="14.8" rx="2.4" fill="none" stroke="url(#gMain)" stroke-width="1.8"/>
+  <rect x="10.6" y="6.6" width="2.8" height="1.2" rx=".6" fill="url(#gMain)"/>
+  <circle cx="12" cy="16.6" r="1" fill="url(#gMain)"/>
+ </symbol>
+
+ <symbol id="i-dreams" viewBox="0 0 24 24">
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gPlate)"/>
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gGlow)" opacity=".22"/>
+  <path d="M14.6 6.2a5.6 5.6 0 1 0 3.6 9.6 6.4 6.4 0 0 1-3.6-9.6z" fill="url(#gGold)"/>
+  <path d="M7.6 8.2l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z" fill="url(#gCool)"/>
+ </symbol>
+
+ <symbol id="i-articles" viewBox="0 0 24 24">
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gPlate)"/>
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gGlow)" opacity=".22"/>
+  <path d="M7 16.8l1-3.2 6.6-6.6 2.2 2.2-6.6 6.6z" fill="url(#gCool)"/>
+  <path d="M15.6 5.4l1.4-1.4 2.2 2.2-1.4 1.4z" fill="url(#gMain)"/>
+  <path d="M6.4 18.4h7" stroke="url(#gCool)" stroke-width="1.6" stroke-linecap="round"/>
+ </symbol>
+
+ <symbol id="i-channels" viewBox="0 0 24 24">
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gPlate)"/>
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gGlow)" opacity=".2"/>
+  <rect x="4.6" y="6.4" width="14.8" height="9.4" rx="2.2" fill="url(#gCool)"/>
+  <path d="M10.2 15.8v2.6l3.4-2.6z" fill="url(#gCool)"/>
+  <path d="M4.6 9.4h14.8" stroke="#0b1018" stroke-width="1.2" opacity=".35"/>
+  <circle cx="6.9" cy="7.9" r=".85" fill="#ff8a95"/>
+  <circle cx="9.6" cy="7.9" r=".85" fill="#e9b95f"/>
+  <path d="M12 12.6l3 1.9-3 1.9z" fill="#fff" opacity=".9"/>
+ </symbol>
+
+ <symbol id="i-assistant" viewBox="0 0 24 24">
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gPlate)"/>
+  <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gGlow)" opacity=".22"/>
+  <rect x="4.8" y="6" width="14.4" height="9.6" rx="3" fill="url(#gCool)"/>
+  <path d="M9 15.6v3l3.2-3z" fill="url(#gCool)"/>
+  <circle cx="9.4" cy="10.8" r="1" fill="#fff"/><circle cx="12" cy="10.8" r="1" fill="#fff"/><circle cx="14.6" cy="10.8" r="1" fill="#fff"/>
+ </symbol>
+ <symbol id="i-search" viewBox="0 0 24 24">
+  <circle cx="10.5" cy="10.5" r="8" fill="url(#gPlate)"/>
+  <circle cx="10.5" cy="10.5" r="8" fill="url(#gGlow)" opacity=".18"/>
+  <circle cx="10.5" cy="10.5" r="5.2" fill="none" stroke="url(#gCool)" stroke-width="2.2"/>
+  <path d="M14.8 14.8 20.5 20.5" stroke="url(#gCool)" stroke-width="2.6" stroke-linecap="round"/>
+  <ellipse cx="8" cy="7.6" rx="2.6" ry="1.6" fill="#fff" opacity=".28"/>
+ </symbol>
+ <symbol id="i-globe" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="9.5" fill="url(#gCool)"/>
+  <ellipse cx="12" cy="12" rx="9.5" ry="9.5" fill="url(#gGlow)" opacity=".2"/>
+  <path d="M2.5 12h19M12 2.5c3 3 3 16 0 19M12 2.5c-3 3-3 16 0 19" stroke="#0b1018" stroke-width="1.4" opacity=".55" fill="none"/>
+  <ellipse cx="9" cy="8" rx="3.2" ry="2" fill="#fff" opacity=".25"/>
+ </symbol>
+ <symbol id="i-home" viewBox="0 0 24 24">
+  <path d="M3 11 12 3l9 8v9.2a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 20.2z" fill="url(#gPlate)"/>
+  <path d="M3 11 12 3l9 8" fill="none" stroke="url(#gGold)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="9.4" y="13" width="5.2" height="9" rx="1.4" fill="url(#gGold)" opacity=".85"/>
+  <path d="M3 11 12 3l9 8v2.4L12 5.6 3 13.4z" fill="#fff" opacity=".18"/>
+ </symbol>
+ <symbol id="i-shield" viewBox="0 0 24 24">
+  <path d="M12 2.4 20 5.6v6.2c0 4.4-3.2 8.4-8 9.8-4.8-1.4-8-5.4-8-9.8V5.6z" fill="url(#gTeal)"/>
+  <path d="M12 2.4 20 5.6v6.2c0 4.4-3.2 8.4-8 9.8-4.8-1.4-8-5.4-8-9.8V5.6z" fill="url(#gGlow)" opacity=".18"/>
+  <path d="m8.2 12.2 2.6 2.6 5-5.2" fill="none" stroke="#06231f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+ </symbol>
+ <symbol id="i-doc" viewBox="0 0 24 24">
+  <path d="M6 2.5h7.5L19 8v12.2a1.3 1.3 0 0 1-1.3 1.3H6.3A1.3 1.3 0 0 1 5 20.2V3.8A1.3 1.3 0 0 1 6.3 2.5z" fill="url(#gPlate)"/>
+  <path d="M13.5 2.5 19 8h-5.5z" fill="url(#gGold)"/>
+  <path d="M8 12h8M8 15.5h8M8 8.8h3" stroke="url(#gCool)" stroke-width="1.7" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="i-sun" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="5" fill="url(#gGold)"/>
+  <path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1" stroke="url(#gGold)" stroke-width="1.8" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="i-moon" viewBox="0 0 24 24">
+  <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z" fill="url(#gCool)"/>
+  <circle cx="9" cy="7.5" r="2.4" fill="#fff" opacity=".2"/>
+ </symbol>
+ <symbol id="i-bookmark" viewBox="0 0 24 24">
+  <path d="M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v15.5L12 16.8 5.5 20.5V5A1.5 1.5 0 0 1 7 3.5z" fill="none" stroke="url(#gCool)" stroke-width="1.8" stroke-linejoin="round"/>
+ </symbol>
+ <symbol id="i-bookmark-fill" viewBox="0 0 24 24">
+  <path d="M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v15.5L12 16.8 5.5 20.5V5A1.5 1.5 0 0 1 7 3.5z" fill="url(#gCool)"/>
+  <path d="M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v15.5L12 16.8 5.5 20.5V5A1.5 1.5 0 0 1 7 3.5z" fill="none" stroke="url(#gCool)" stroke-width="1.8" stroke-linejoin="round"/>
+ </symbol>
+</svg>

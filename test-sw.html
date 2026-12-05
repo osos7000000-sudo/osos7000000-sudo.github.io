@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تنظيف المتصفح — Reset page</title>
+</head>
+<body>
+<h1>تنظيف نسخة المتصفح القديمة</h1>
+<pre id="log">starting...</pre>
+<p><a href="/">افتح الموقع بعد كده / open the site after this</a></p>
+<script>
+(function(){
+  var out = document.getElementById('log');
+  function log(s){ out.textContent += "\n" + s; }
+  var tasks = [];
+  if ('serviceWorker' in navigator) {
+    tasks.push(navigator.serviceWorker.getRegistrations().then(function(rs){
+      log('service workers found: ' + rs.length);
+      return Promise.all(rs.map(function(r){ return r.unregister().then(function(ok){ log('unregistered: ' + (r.scope||'?') + ' -> ' + ok); }); }));
+    }).catch(function(e){ log('sw error: ' + e); }));
+  } else { log('no serviceWorker support'); }
+  if (window.caches && caches.keys) {
+    tasks.push(caches.keys().then(function(ks){
+      log('caches found: ' + ks.length);
+      return Promise.all(ks.map(function(k){ return caches.delete(k).then(function(){ log('cache deleted: ' + k); }); }));
+    }).catch(function(e){ log('cache error: ' + e); }));
+  }
+  try { localStorage.clear(); sessionStorage.clear(); log('storage cleared'); } catch(e){ log('storage error: ' + e); }
+  Promise.all(tasks).then(function(){ log('DONE - now open the site again'); });
+})();
+</script>
+</body>
+</html>
