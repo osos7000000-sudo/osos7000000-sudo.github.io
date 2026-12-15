@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://osama-gamal.pages.dev/sitemap_index.xml
+Sitemap: https://osama-gamal.pages.dev/sitemap.xml
+Sitemap: https://osama-gamal.pages.dev/sitemap-en.xml
+Sitemap: https://osama-gamal.pages.dev/sitemap-es.xml
+Sitemap: https://osama-gamal.pages.dev/sitemap-fr.xml
+Sitemap: https://osama-gamal.pages.dev/sitemap-tr.xml
+Sitemap: https://osama-gamal.pages.dev/sitemap-id.xml

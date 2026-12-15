@@ -1,0 +1,34 @@
+الموقع منشور وشغال
+==================
+https://osama-gamal.pages.dev
+
+المشروع على Cloudflare Pages اسمه osama-gamal، وحسابه هو حسابك (osos7000000@gmail.com)،
+والدخول عليه بـ Continue with Google.
+
+المساعد الذكي شغال على Workers AI من خلال Pages Function اسمها functions/api.js،
+وبيترد على /api، والربط اسمه AI في Settings > Bindings.
+الموديل الحالي: @cf/meta/llama-4-scout-17b-16e-instruct
+(الموديلات القديمة @cf/meta/llama-3.1-8b-instruct و -fp8 اتلغت من Cloudflare، وده سبب أي خطأ لو رجعت لها.)
+
+تحديث الموقع
+------------
+- عدّل الملفات، وبعدها ارفع نسخة جديدة:
+  من الداشبورد: المشروع > Create new deployment > ارفع zip جديد.
+  أو من أي جهاز فيه Node: npx wrangler pages deploy . --project-name osama-gamal
+- ملف zip جاهز للتعديل: osama-gamal-site.zip (نفس محتوى الموقع).
+
+الحدود المجانية
+---------------
+- Pages: 20,000 ملف، 500 نشر في الشهر، مفيش حد للترافيك مذكور.
+  https://developers.cloudflare.com/pages/platform/limits/
+- Workers/Functions: 100,000 طلب في اليوم.
+  https://developers.cloudflare.com/workers/platform/limits/
+- Workers AI: 10,000 Neurons في اليوم، بتترجع 00:00 UTC.
+  https://developers.cloudflare.com/workers-ai/platform/pricing/
+لو الحصة خلصت، المساعد بيرجع لإجاباته الجاهزة والموقع بيفضل شغال.
+مفيش ضمان "مجاني للأبد" من أي شركة — دي حدود الخطة المجانية الحالية.
+
+بعد النشر
+---------
+- sitemap.xml و robots.txt جاهزين برابط الموقع.
+- لو غيّرت اسم المشروع، لازم تحدّث الروابط في sitemap.xml و robots.txt و og:image.
